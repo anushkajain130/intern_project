@@ -1,0 +1,14 @@
+venv/
+.venv/
+.vscode/
+__pycache__/
+Ignore This/
+*.pyc
+.env
+*.db
+*.log
+.DS_Store
+venv/
+.venv/
+__pycache__/
+app/dump/
